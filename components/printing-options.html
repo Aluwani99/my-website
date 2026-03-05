@@ -1,0 +1,40 @@
+    <!-- Printing Options -->
+    <section class="printing-options">
+        <h2 class="section-title" data-aos="fade-up">Printing Options</h2>
+        <div class="options-container" data-aos="fade-up">
+            <div class="option-card">
+                <h3>Paper Size</h3>
+                <select id="paperSize" onchange="calculatePrice()">
+                    <option value="a4">A4 - R5.00</option>
+                    <option value="a3">A3 - R10.00</option>
+                    <option value="a2">A2 - R20.00</option>
+                    <option value="a1">A1 - R35.00</option>
+                    <option value="a0">A0 - R50.00</option>
+                </select>
+            </div>
+            <div class="option-card">
+                <h3>Color Options</h3>
+                <select id="colorOption" onchange="calculatePrice()">
+                    <option value="bw">Black & White - R2.00</option>
+                    <option value="color">Full Color - R5.00</option>
+                </select>
+            </div>
+            <div class="option-card">
+                <h3>Paper Type</h3>
+                <select id="paperType" onchange="calculatePrice()">
+                    <option value="standard">Standard - R0.00</option>
+                    <option value="glossy">Glossy - R3.00</option>
+                    <option value="cardstock">Cardstock - R5.00</option>
+                    <option value="vinyl">Vinyl - R15.00</option>
+                </select>
+            </div>
+            <div class="option-card">
+                <h3>Quantity</h3>
+                <input type="number" id="quantity" min="1" value="1" onchange="calculatePrice()">
+            </div>
+        </div>
+        <div class="price-calculator" data-aos="zoom-in">
+            <h3>Total Price: <span id="totalPrice">R10.00</span></h3>
+            <button class="btn-primary btn-large" onclick="addToCartFromUpload()">Add to Cart</button>
+        </div>
+    </section>

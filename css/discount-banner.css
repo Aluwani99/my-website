@@ -1,0 +1,33 @@
+/* ========================================
+   DISCOUNT BANNER STYLES
+   ======================================== */
+
+.discount-banner {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, var(--primary-orange), #ff8c2e);
+    color: var(--white);
+    text-align: center;
+}
+
+.discount-banner h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: pulse 2s infinite;
+}
+
+.discount-banner p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.discount-code {
+    background: rgba(255,255,255,0.2);
+    padding: 15px 40px;
+    border-radius: 50px;
+    display: inline-block;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 5px;
+    border: 2px dashed var(--white);
+}

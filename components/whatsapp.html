@@ -1,0 +1,57 @@
+<!-- Floating WhatsApp Widget -->
+<div class="whatsapp-widget">
+    <!-- Main WhatsApp Button -->
+    <div class="whatsapp-button" onclick="toggleWhatsAppWidget()">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-notification">1</span>
+    </div>
+    
+    <!-- WhatsApp Chat Panel (hidden by default) -->
+    <div class="whatsapp-panel" id="whatsappPanel">
+        <div class="whatsapp-header">
+            <div class="header-avatar">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="header-info">
+                <h4>Webfast Printing</h4>
+                <p>Online | Usually replies in minutes</p>
+            </div>
+            <button class="close-panel" onclick="toggleWhatsAppWidget()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="whatsapp-messages" id="whatsappMessages">
+            <!-- Welcome message -->
+            <div class="message received">
+                <div class="message-content">
+                    👋 Hello! Welcome to Webfast Printing support.
+                </div>
+                <span class="message-time">Just now</span>
+            </div>
+            
+            <div class="message received">
+                <div class="message-content">
+                    How can we help you today? Please select an option:
+                </div>
+            </div>
+            
+            <!-- Options will be added here by JavaScript -->
+            <div class="options-container" id="optionsContainer"></div>
+        </div>
+        
+        <div class="whatsapp-footer">
+            <div class="typing-indicator" id="typingIndicator" style="display: none;">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="input-container">
+                <input type="text" id="whatsappInput" placeholder="Type a message..." onkeypress="handleInputKeypress(event)">
+                <button onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,78 @@
+/* ========================================
+   UPLOAD SECTION STYLES
+   ======================================== */
+
+.upload-section {
+    padding: 80px 20px;
+    background: var(--light-bg);
+}
+
+.upload-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.upload-area {
+    border: 3px dashed var(--primary-orange);
+    border-radius: 10px;
+    padding: 3rem;
+    text-align: center;
+    background: var(--white);
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    background: #fff0e6;
+    transform: scale(1.02);
+}
+
+.upload-icon {
+    font-size: 4rem;
+    color: var(--primary-orange);
+    margin-bottom: 1rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.btn-upload {
+    background: var(--primary-orange);
+    color: var(--white);
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 1rem 0;
+    transition: var(--transition);
+}
+
+.btn-upload:hover {
+    background: #ff8c2e;
+    transform: translateY(-2px);
+}
+
+.file-info {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.file-list {
+    margin-top: 2rem;
+}
+
+.file-item {
+    background: var(--white);
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow);
+}

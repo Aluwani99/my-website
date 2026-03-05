@@ -1,0 +1,40 @@
+<!-- Products Section - Modern Carousel with Animations -->
+<section id="shop" class="products-showcase">
+    <div class="products-particles"></div>
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-badge">SHOP NOW</span>
+            <h2 class="section-title">Webfast Printing <span class="highlight">Shop Near Me</span></h2>
+            <div class="title-decoration">
+                <i class="fas fa-tag"></i>
+                <span class="line"></span>
+                <i class="fas fa-shopping-bag"></i>
+                <span class="line"></span>
+                <i class="fas fa-gift"></i>
+            </div>
+            <p class="section-subtitle">Browse our collection of premium printing products</p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="product-filters" data-aos="fade-up" data-aos-delay="100">
+            <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+            <button class="filter-btn" onclick="filterProducts('calendars')">Calendars</button>
+            <button class="filter-btn" onclick="filterProducts('printing')">Printing</button>
+            <button class="filter-btn" onclick="filterProducts('apparel')">Apparel</button>
+            <button class="filter-btn" onclick="filterProducts('signage')">Signage</button>
+        </div>
+
+        <!-- Products Grid - Modern Design -->
+        <div class="products-grid-modern" id="productsGrid">
+            <!-- Products will be dynamically loaded here -->
+        </div>
+
+        <!-- View All Button -->
+        <div class="products-footer" data-aos="fade-up">
+            <button class="btn-load-more" onclick="loadMoreProducts()">
+                <span>Load More Products</span>
+                <i class="fas fa-sync-alt"></i>
+            </button>
+        </div>
+    </div>
+</section>

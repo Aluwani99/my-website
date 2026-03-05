@@ -1,0 +1,17 @@
+    <!-- Upload Section -->
+    <section class="upload-section">
+        <h2 class="section-title" data-aos="fade-up">Upload Your Files</h2>
+        <div class="upload-container" data-aos="fade-up">
+            <div class="upload-area" id="uploadArea">
+                <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                <h3>Drag & Drop Files Here</h3>
+                <p>or</p>
+                <button class="btn-upload" onclick="document.getElementById('fileInput').click()">
+                    Browse Files
+                </button>
+                <input type="file" id="fileInput" multiple accept=".pdf,.jpg,.png,.doc,.docx,.ai,.eps,.svg" style="display: none;">
+                <p class="file-info">Supported formats: PDF, AI, EPS, SVG, JPG, PNG (Max: 100MB)</p>
+            </div>
+            <div class="file-list" id="fileList"></div>
+        </div>
+    </section>

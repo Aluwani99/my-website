@@ -1,0 +1,227 @@
+/* ========================================
+   NAVIGATION STYLES
+   ======================================== */
+
+.navbar {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    position: relative;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--dark-blue);
+    margin: 0;
+}
+
+.logo span {
+    color: var(--primary-orange);
+    font-weight: 700;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex !important;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-blue);
+    font-weight: 500;
+    transition: var(--transition);
+    position: relative;
+    font-size: 1rem;
+    padding: 5px 0;
+}
+
+.nav-links a:hover {
+    color: var(--primary-orange);
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary-orange);
+    transition: var(--transition);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.nav-links a.active {
+    color: var(--primary-orange);
+}
+
+/* Dropdown Menu Styles */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dropbtn i {
+    font-size: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover .dropbtn i {
+    transform: rotate(180deg);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 200px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    z-index: 1000;
+    padding: 10px 0;
+    margin-top: 10px;
+    border: 1px solid var(--light-gray);
+}
+
+.dropdown-content a {
+    color: var(--dark-blue) !important;
+    padding: 12px 20px !important;
+    text-decoration: none;
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem !important;
+    transition: all 0.3s ease;
+}
+
+.dropdown-content a i {
+    width: 20px;
+    color: var(--primary-orange);
+    font-size: 1rem;
+}
+
+.dropdown-content a:hover {
+    background: rgba(255,107,0,0.1);
+    color: var(--primary-orange) !important;
+    padding-left: 25px !important;
+}
+
+.dropdown-content a:hover i {
+    color: var(--primary-orange);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navigation Cart Styles */
+.nav-cart {
+    margin-left: 20px;
+}
+
+.nav-cart .cart-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--dark-blue);
+    background: var(--light-bg);
+    padding: 8px 15px;
+    border-radius: 30px;
+    border: 1px solid var(--light-gray);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-cart .cart-icon:hover {
+    background: var(--primary-orange);
+    color: white;
+    border-color: var(--primary-orange);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255,107,0,0.2);
+}
+
+.nav-cart .cart-icon i {
+    font-size: 1.2rem;
+    color: var(--primary-orange);
+    transition: all 0.3s ease;
+}
+
+.nav-cart .cart-icon:hover i {
+    color: white;
+}
+
+.nav-cart .cart-count {
+    background: var(--primary-orange);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    min-width: 20px;
+    text-align: center;
+    border: 2px solid white;
+}
+
+.nav-cart .cart-icon:hover .cart-count {
+    background: white;
+    color: var(--primary-orange);
+}
+
+.nav-cart .cart-total {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--dark-blue);
+}

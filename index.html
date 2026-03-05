@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webfast Printing | George | Best Printing Shop Near me</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- All components will be loaded here by JavaScript -->
+    <div id="sticky-header"></div>
+    <div id="hero"></div>
+    <div id="services"></div>
+    <div id="how-it-works"></div>
+    <div id="products"></div>
+    <div id="stats"></div>
+    <div id="about"></div>
+    <div id="portfolio"></div>
+    <div id="why-choose-us"></div>
+    <div id="discount-banner"></div>
+    <div id="testimonials"></div>
+    <div id="faq"></div>
+    <div id="blog"></div>
+    <div id="upload"></div>
+    <div id="printing-options"></div>
+    <div id="footer"></div>
+    <div id="cart-sidebar"></div>
+    <div id="whatsapp"></div>
+
+    <!-- Loading Indicator -->
+    <div id="loading" style="text-align: center; padding: 50px;">
+        <i class="fas fa-spinner fa-spin" style="font-size: 3rem; color: #ff6b00;"></i>
+        <p>Loading website...</p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Array of components to load
+        const components = [
+            'sticky-header', // NEW - loads both topbar and navigation together
+            'hero',
+            'services',
+            'how-it-works',
+            'products',
+            'stats',
+            'about',
+            'portfolio',
+            'why-choose-us',
+            'discount-banner',
+            'testimonials',
+            'faq',
+            'blog',
+            'upload',
+            'printing-options',
+            'footer',
+            'cart-sidebar',
+            'whatsapp'
+        ];
+
+        // Track loaded components
+        let loadedCount = 0;
+
+        // Load each component
+        components.forEach(component => {
+            fetch(`components/${component}.html`)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error(`Failed to load ${component}`);
+                    }
+                    return response.text();
+                })
+                .then(data => {
+                    document.getElementById(component).innerHTML = data;
+                    loadedCount++;
+                    
+                    // Hide loading when all components are loaded
+                    if (loadedCount === components.length) {
+                        document.getElementById('loading').style.display = 'none';
+                        
+                        // Initialize AOS after all content is loaded
+                        if (typeof AOS !== 'undefined') {
+                            AOS.init({
+                                duration: 1000,
+                                once: true,
+                                offset: 100,
+                                easing: 'ease-in-out'
+                            });
+                        }
+                        
+                        // Initialize mobile menu functionality
+                        initMobileMenu();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error loading component:', error);
+                    document.getElementById(component).innerHTML = 
+                        `<div style="color: red; padding: 20px; text-align: center;">
+                            Error loading ${component}. Please refresh the page.
+                        </div>`;
+                    loadedCount++;
+                });
+        });
+
+        // Mobile menu functionality
+        function initMobileMenu() {
+            const mobileMenu = document.querySelector('.mobile-menu');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (mobileMenu && navLinks) {
+                mobileMenu.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                });
+            }
+        }
+    </script>
+</body>
+</html>

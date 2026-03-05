@@ -1,0 +1,30 @@
+/* ========================================
+   STATS SECTION STYLES
+   ======================================== */
+
+.stats {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, var(--dark-blue), #16213e);
+    color: var(--white);
+}
+
+.stats-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--primary-orange);
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}

@@ -1,0 +1,66 @@
+/* ========================================
+   BASE STYLES & VARIABLES
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-orange: #ff6b00;
+    --dark-blue: #1a1a2e;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+    --gray: #666666;
+    --light-gray: #e0e0e0;
+    --shadow: 0 5px 15px rgba(0,0,0,0.1);
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* Sticky Header Container */
+.sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: white; /* Ensures background when scrolling */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Optional shadow when sticky */
+}
+
+/* Update existing styles to work with the container */
+.top-bar-modern {
+    position: relative;
+    top: 0;
+    z-index: 1001;
+}
+
+.navbar {
+    position: relative;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Add transition for smooth scroll effect */
+.sticky-header {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Optional: Add shadow when scrolled (you'll need JavaScript for this) */
+.sticky-header.scrolled {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
